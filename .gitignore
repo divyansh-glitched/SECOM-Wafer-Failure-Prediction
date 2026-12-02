@@ -1,0 +1,12 @@
+
+env/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Dataset
+uci-secom.csv
+Project15_Wafer_Defect_TSNE_SVM_Clean-v2.ipynb
