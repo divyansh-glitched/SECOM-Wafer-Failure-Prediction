@@ -297,3 +297,13 @@ Possible future work includes:
 **Domain:** Machine Learning  
 **Application:** Streamlit  
 **Classifier:** PCA + LinearSVC
+
+## Team Members
+
+This project was developed collaboratively by:
+
+- Member 1 – GitHub: @Advait199
+- Member 2 – GitHub: @ayushvardhan25
+- Member 3 – GitHub: @futureankit555-coder
+- Member 4 – GitHub: @pandeyashutosh1910-droid
+- Member 5 – GitHub: @divyansh-glitched
